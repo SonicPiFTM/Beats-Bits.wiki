@@ -10,6 +10,6 @@ En esta página encontrarán links a diferentes herramientas, novedades, y otros
 
 **Estos los elegimos para vos:** [¡escuchalos!](https://soundcloud.com/sonicpi-ftm/sets/sonic-pi-ftm)
 
-**Aquí tenés un piano para probar las notas con el cifrado americano: **[¡adelante!](https://es.tabnabber.com/play/)
+**Aquí tenés un piano para probar las notas con el cifrado americano:** [¡adelante!](https://es.tabnabber.com/play/)
 
 **Si querés enviar tu canción:** [hacé click aquí](https://forms.gle/CvruYaFPdFvRUh5y6)
