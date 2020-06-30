@@ -4,4 +4,10 @@
 
 En esta página encontrarán links a diferentes herramientas, novedades, y otros para aprender mucho, mucho más sobre Sonic Pi.
 
+**Para bajar Sonic Pi:** [hacé click aquí](www.sonic-pi.net)
+
+**¿Querés escuchar temas compuestos en Sonic Pi?:** [¡entrá acá!](https://soundcloud.com/search?q=Sonic%20Pi)
+
+**Estos los elegimos para vos:** [¡escuchalos!](https://soundcloud.com/sonicpi-ftm/sets/sonic-pi-ftm)
+
 **Si querés enviar tu canción:** [hacé click aquí](https://forms.gle/CvruYaFPdFvRUh5y6)
