@@ -13,3 +13,5 @@ En esta página encontrarán links a diferentes herramientas, novedades, y otros
 **Aquí tenés un piano para probar las notas con el cifrado americano:** [¡adelante!](https://es.tabnabber.com/play/)
 
 **Si querés enviar tu canción:** [hacé click aquí](https://forms.gle/CvruYaFPdFvRUh5y6)
+
+**¿Querés manejarte muy rápido con Sonic Pi?:** [acá tenés un resumen de las teclas rápidas.](https://drive.google.com/file/d/1YiH1Am4-M8isBM3aOiryUzTgc8HDYO4h/view)
