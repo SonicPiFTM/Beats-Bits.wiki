@@ -15,3 +15,5 @@ En esta página encontrarán links a diferentes herramientas, novedades, y otros
 **Si querés enviar tu canción:** [hacé click aquí](https://forms.gle/CvruYaFPdFvRUh5y6)
 
 **¿Querés manejarte muy rápido con Sonic Pi?:** [acá tenés un resumen de las teclas rápidas.](https://drive.google.com/file/d/1YiH1Am4-M8isBM3aOiryUzTgc8HDYO4h/view)
+
+**Y si querés entrar al infinito y más allá de Sonic Pi, no te pierdas este** [FORO](https://in-thread.sonic-pi.net/)
